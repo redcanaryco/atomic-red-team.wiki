@@ -21,9 +21,13 @@ The messages in red indicate that merging is blocked until the PR has been revie
 
 # Create Basic PR through the Web Interface
 
-You can make a quick fix to an existing test by using the GitHub web interface. This is a good technique to use if you are simply fixing a typo or making a description more verbose or clear for an existing test. This [5 minute video](https://youtu.be/EvDYc5oWxdI) walks you through the process of submitting a simple PR in this way.
+You can make a quick fix to an existing atomic test by using the GitHub web interface. This is a good technique to use if you are simply fixing a typo or making a description more verbose or clear for an existing test. This [5 minute video](https://youtu.be/EvDYc5oWxdI) walks you through the process of submitting a simple PR in this way.
 
 # Create New Atomic and Submit PR through the Web Interface
+
+If you would like to add a brand new atomic test, you can create the yaml test definition manually according to [this spec](https://github.com/redcanaryco/atomic-red-team/blob/master/atomic_red_team/spec.yaml), or you can use the [Atomic-Gui](https://github.com/redcanaryco/invoke-atomicredteam/wiki/The-Atomic-GUI) web interface. The Atomic GUI will help you avoid the many pitfalls that are common when manually writing yaml. This [12 minute video](https://youtu.be/l1zwudJkev0) will walk you through using the Atomic GUI and submitting a Pull Request.
+
+**Note**: To use the Atomic GUI you must have first [installed the execution framework](https://github.com/redcanaryco/invoke-atomicredteam/wiki/Installing-Atomic-Red-Team) and [imported the module](https://github.com/redcanaryco/invoke-atomicredteam/wiki/Import-the-Module).
 
 # Use Git Command Line
 
