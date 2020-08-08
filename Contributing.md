@@ -69,8 +69,14 @@ Remember that the goal is to synchronize your master branch with Red Canary's ma
 
 # Atomic Test Design Guidelines
 * Atomic Folder Structure
-  * Each Technique Folder (e.g. T1003) will have one yaml file and one markdown file. It will optionally contain a `bin` and/or `src` directory. The `bin` for should contain any supporting files that are binary files and the `src` directory should contain any supporting files that are human readable.
+  * Each Technique Folder (e.g. T1003) will have one yaml file and one markdown file. It will optionally contain a `bin` and/or `src` folder. The `bin` folder should contain any supporting files that are binary files and the `src` directory should contain any supporting files that are human readable.
+* Provide source for binary files
+  * If you have created a custom binary for an atomic test, please provide the source code for it in the `src` folder if possible.
+* Avoid committing tools and scripts to this repository that live elsewhere
+  * Instead of copying a tool from another repository and committing into this repository, use [prereq_commands]() to automatically pull down these tools from their original source as needed. This avoids copyright issues and excessive tripping of alerts when simply installing Atomic Red Team.
 * Output file name with T# in it
+* prereqs are intended to be onetime items (needed once and not removed by cleanup commands)
+* cleanup commands should not show errors when run multiple times
 * Descriptive test names
 * Test description with blog links and “what to look for”
 * Work out of the box (environment vars, input args)
