@@ -31,7 +31,9 @@ If you would like to add a brand new atomic test, you can write the atomic test 
 
 # Use Git Command Line
 
-Submitting a a basic PR using the Web Interface is easier for beginners and more intuitive, it is not ideal for making large or complicated changes affecting multiple files within the repository. In this case, you can use the `git` command line tool for [Windows](https://git-scm.com/download/win), [Linux](https://git-scm.com/download/linux) and [macOS](https://www.atlassian.com/git/tutorials/install-git).
+Submitting a basic PR using the Web Interface is easier for beginners and more intuitive, but it is not ideal for making large or complicated changes affecting multiple files within the repository. In this case, you can use the `git` command line tool for [Windows](https://git-scm.com/download/win), [Linux](https://git-scm.com/download/linux) and [macOS](https://www.atlassian.com/git/tutorials/install-git).
+
+The following summary of git commands will help you know how to clone and setup your repository in preparation for submitting a PR.
 
 ```bash
 # Clone your fork of the Red Canary Atomic Red Team Repository
@@ -54,6 +56,12 @@ git push origin master
 ​
 # Create a new branch from master to work on your new feature and switch to it
 git checkout -b my-branch
+
+# add and commit your new/modified files in the repository, use "git status" to see what is new/changed
+git add /path/to/new/changed/file.yaml
+git commit -m "This is a message briefly describing what changed"
+
+
 ```
 # Atomic Test Design Guidelines
 * Markdown/yaml/src/bin
