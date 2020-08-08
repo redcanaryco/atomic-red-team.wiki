@@ -62,6 +62,7 @@ git add /path/to/new/changed/file.yaml
 git commit -m "This should be a short message describing what changed."
 
 # Push the changes out to your repository residing in GitHub on the web
+# The output from this command will tell you where to go on the web to submit the PR
 git push origin <branch-name>
 ```
 Remember that the goal is to synchronize your master branch with Red Canary's master branch immediately before creating a feature branch. It is best to always make your changes to a branch other than master branch. Therefore, you should expect to repeat the steps from "Update your forked master branch to match Red Canary's repo" and below often (immediately before working on each new feature or addition).
