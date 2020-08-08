@@ -64,7 +64,7 @@ git commit -m "This should be a short message describing what changed."
 # Push the changes out to your repository residing in GitHub on the web
 git push origin <branch-name>
 ```
-Remember that the goal is to synchronize you master branch with Red Canary's master branch immediately before creating a feature branch where you will make your changes. It is best to always make your changes to a branch other than master and do your pull requests from your branch. Therefore, you should expect to repeat the steps from "Update your forked master branch to match Red Canary's repo" and below often (immediately before working on each new feature or addition).
+Remember that the goal is to synchronize your master branch with Red Canary's master branch immediately before creating a feature branch. It is best to always make your changes to a branch other than master branch. Therefore, you should expect to repeat the steps from "Update your forked master branch to match Red Canary's repo" and below often (immediately before working on each new feature or addition).
 
 # Atomic Test Design Guidelines
 * Markdown/yaml/src/bin
