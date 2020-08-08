@@ -1,6 +1,6 @@
-What is Atomic Red Team?
+## What is Atomic Red Team?
 
-How can Atomic Red Team help me?
+## How can Atomic Red Team help me?
 
 How well does Atomic Red Team cover the MITRE ATT&CK Techniques?
 
