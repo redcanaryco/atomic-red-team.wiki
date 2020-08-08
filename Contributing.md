@@ -12,6 +12,13 @@ If you look at the PR as soon as it is created you might notice a yellow message
 ![image](https://user-images.githubusercontent.com/22311332/89718838-aaedb300-d97f-11ea-8e8b-5a5af750aac5.png)
 This is because every time a PR or a commit to a PR is made, some scripts run automatically using to [circle**ci**](https://circleci.com/) platform to validate that the contribution meets certain specifications. Don't panic if your PR fails these checks, you can click on the `Details` link to find out why, edit the PR to fix it, and be good to go.
 
+Another helpful thing that the automated scripts do is build those beautiful markdown files (.md) that describe the atomic test in a easily human-readable format. The markdown files are built from the test definition yaml files, which contain the same information, but are more machine readable than human readable.
+
+After your PR has passed the automated checks you will see the "All checks have passed" message as shown below.
+![image](https://user-images.githubusercontent.com/22311332/89719092-f608c580-d981-11ea-97ed-bdddcff9c105.png)
+
+The messages in red indicate that merging is blocked until the PR has been reviewed and approved by on of the project maintainers. Your contribution will not become a part of the official project until it has been both approved and merged by a maintainer. Check back on your PR regularly as a maintainer may post comments or request changes to your PR before they will approve it.
+
 # Create Basic PR through the Web Interface
 
 # Create New Atomic and Submit PR through the Web Interface
@@ -25,3 +32,4 @@ This is because every time a PR or a commit to a PR is made, some scripts run au
 * Test description with blog links and “what to look for”
 * Work out of the box (environment vars, input args)
 * You can commit to that same branch and it will become part of the same PR (no need to close PR and open a new one)
+* No need to edit and sumbit T####.md files, they are automatically generated.
