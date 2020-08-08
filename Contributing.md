@@ -74,14 +74,16 @@ Remember that the goal is to synchronize your master branch with Red Canary's ma
   * If you have created a custom binary for an atomic test, please provide the source code for it in the `src` folder if possible.
 * Avoid committing tools and scripts to this repository that live elsewhere
   * Instead of copying a tool from another repository and committing into this repository, use prereq_commands to automatically pull down these tools from their original source as needed. This avoids copyright issues and excessive tripping of alerts when simply installing Atomic Red Team. See the [yaml spec file](https://github.com/redcanaryco/atomic-red-team/blob/master/atomic_red_team/spec.yaml) for more details on how dependencies and prereq commands are intended to work.
-* Output file name with T# in it
+* Include Technique number in output file name 
+  * If your test writes an output file to disk, use the technique number (e.g. T1103.001) in the file name to help distinguish it from other output files.
 * Dependencies (aka Prereqs)
   * Prereqs allow a user to validate that the system they are about to run the test on has the files and programs needed in order to successfully execute the test. Prereqs or expected to only need to be installed once per host and should not be removed by cleanup commands.
 * Cleanup commands
   * Cleanup commands should be able to be run multiple times in a row without generating error messages to the user. This can be accomplished in most cases by using `-ErrorAction Ignore` in PowerShell or piping output to nul from the command prompt. The most common cleanup command is to delete a file, so running the cleanup command when that file doesn't exist should just silently continue.
 * Use descriptive test names
   * The name of the atomic test should be descriptive enough to give a basic understanding of what the test does. Basic names like "PowerShell" or "Recon" should be expanded to give a better indication of what the test does and to distinguish it from other tests.
-* Test description with blog links and “what to look for”
+* Test descriptions
+  * Please describe what the test does AND what the user should look for to determine if the test ran succesfully. If possible, include a link to a web page with more information about the attack.
 * Work out of the box (environment vars, input args)
 * You can commit to that same branch and it will become part of the same PR (no need to close PR and open a new one)
 * No need to edit and sumbit T####.md files, they are automatically generated.
