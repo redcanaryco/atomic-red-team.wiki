@@ -8,6 +8,8 @@ How can I get started?
 
 Are there Atomic Tests for Linux and macOS?
 
+How did the Atomic Red Team project get started?
+
 What does Red Canary do?
 
 Couldn't AV vendor use this tool too and render it useless?
