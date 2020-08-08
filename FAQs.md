@@ -16,4 +16,8 @@ How does Atomic Red Team compare to other free and open source attack emulation 
 
 Does Atomic Red Team negate the need for a traditional red team?
 
+Can I chain multiple atomic tests together to emulate specific attack groups?
+
+Can I run an Atomic Red Team test on a remote machine, where Atomic Red Team is not installed?
+
 Where can I go to learn more?
