@@ -20,4 +20,6 @@ Can I chain multiple atomic tests together to emulate specific attack groups?
 
 Can I run an Atomic Red Team test on a remote machine, where Atomic Red Team is not installed?
 
+Is there a notification when new atomic tests are added?
+
 Where can I go to learn more?
