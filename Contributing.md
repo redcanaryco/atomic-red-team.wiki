@@ -97,6 +97,6 @@ Remember that the goal is to synchronize your master branch with Red Canary's ma
 * Auto generated guid
   * When an atomic test is first merged into the official repository is will be assigned a unique guid which you can find in the yaml file as the `auto_generated_guid` element. When submitting a new test, do not include this yaml attribute and it will be added for you when merged. If you are working with a pre-existing test, do not remove or edit the auto_generated_guid.
 * Validating yaml and building Markdown files locally (optional)
-  * When you submit a PR, some scripts will validate your yaml files and generate the markdown files in the cloud. If you want to validate or generate the markdown files locally you can use Ruby to execute the `validate-atomics` and `generate-atomic-docs.rb` from the `bin` directory.
+  * When you submit a PR, some scripts will validate your yaml files and generate the markdown files in the cloud. If you want to validate or generate the markdown files locally you can use Ruby to execute the `validate-atomics.rb` and `generate-atomic-docs.rb` from the `bin` directory.
 * Join the Atomic Red Team Slack workspace
   * The [Atomic Red Team Slack workspace](https://slack.atomicredteam.io/) is a friendly community full people anxious to help answer even the most basic questions.
