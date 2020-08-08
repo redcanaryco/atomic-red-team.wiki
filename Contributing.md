@@ -10,7 +10,7 @@ When a PR is submitted it must be reviewed and approved by one of the project ma
 
 If you look at the PR as soon as it is created you might notice a yellow message like the one below saying "Some Checks haven't completed yet" and a little sub-note about circleci running some pending tasks.
 ![image](https://user-images.githubusercontent.com/22311332/89718838-aaedb300-d97f-11ea-8e8b-5a5af750aac5.png)
-This is because every time a PR or a commit to a PR is made, some scripts run automatically using to [circle**ci**](https://circleci.com/) platform to validate that the contribution meets certain specifications. Don't panic if your PR fails these checks, you can click on the `Details` link to find out why, edit the PR to fix it, and be good to go.
+This is because every time a PR or a commit to a PR is made, some scripts run automatically using to [circle**ci**](https://circleci.com/) platform to validate that the contribution meets certain specifications. Don't panic if your PR fails these checks, you can click on the `Details` link to find out why. You can then edit the PR to fix any issues until you get things to pass the automated tests.
 
 Another helpful thing that the automated scripts do is build those beautiful markdown files (.md) that describe the atomic test in a easily human-readable format. The markdown files are built from the test definition yaml files, which contain the same information, but are more machine readable than human readable.
 
