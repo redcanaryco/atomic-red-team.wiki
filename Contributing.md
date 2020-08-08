@@ -47,22 +47,25 @@ cd atomic-red-team
 git remote set-url origin https://github.com/<your-github-username>/atomic-red-team.git
 git remote add upstream https://github.com/redcanaryco/atomic-red-team.git
 ​
-# Update your forked master branch to match red canary's repo
+# Update your forked master branch to match Red Canary's repo
 # Do this right before creating a feature branch and working on it
 git checkout master
 git fetch --all
 git rebase upstream/master
 git push origin master
 ​
-# Create a new branch from master to work on your new feature and switch to it
-git checkout -b my-branch
+# Create a new branch from master to work on your new feature and switch to it (replace <branch-name> with whatever name you would like to use for your branch)
+git checkout -b <branch-name>
 
-# add and commit your new/modified files in the repository, use "git status" to see what is new/changed
+# Add and commit your new/modified files to your local branch (not on the web), use "git status" to see what is new/changed
 git add /path/to/new/changed/file.yaml
 git commit -m "This is a message briefly describing what changed"
 
-
+# Push the changes out to your repository residing in GitHub on the web
+git push origin <branch-name>
 ```
+Remember that the goal is to synchronize you master branch with Red Canary's master branch immediately before creating a feature branch where you will make your changes. It is best to always make your changes to a branch other than master and do your pull requests from your branch. Therefore, you should expect to repeat the steps from "Update your forked master branch to match Red Canary's repo" and below often (immediately before working on each new feature or addition).
+
 # Atomic Test Design Guidelines
 * Markdown/yaml/src/bin
 * Output file name with T# in it
