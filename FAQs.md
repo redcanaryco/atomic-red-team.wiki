@@ -12,11 +12,13 @@
 
 ## What does Red Canary do?
 
-## Couldn't AV vendor use this tool too and render it useless?
+## Couldn't AV vendors use this tool too and render it useless?
 
 ## How does Atomic Red Team compare to other free and open source attack emulation tools?
 
 ## Does Atomic Red Team negate the need for a traditional red team?
+
+There will always be things that red teams can do that can't be scripted in the Atomic Red Team project. For example, realistic phishing emails from a believable source, vishing, credential stuffing, zero-day exploitation, etc. There are things that red teams can do better than atomic red team and vice versa, so there is a need for both.
 
 ## Can I chain multiple atomic tests together to emulate specific attack groups?
 
