@@ -31,6 +31,8 @@ If you would like to add a brand new atomic test, you can write the atomic test 
 
 # Use Git Command Line
 
+Submitting a a basic PR using the Web Interface is easier for beginners and more intuitive, it is not ideal for making large or complicated changes affecting multiple files within the repository. In this case, you can use the `git` command line tool for [Windows](https://git-scm.com/download/win), [Linux](https://git-scm.com/download/linux) and [macOS](https://www.atlassian.com/git/tutorials/install-git).
+
 ```bash
 # Clone your fork of the Red Canary Atomic Red Team Repository
 git clone https://github.com/<your-github-username>/atomic-red-team.git
