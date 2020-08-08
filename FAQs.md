@@ -24,6 +24,6 @@ Is there a notification when new atomic tests are added?
 
 Does Atomic Red Team cover cloud infrastructure attacks?
 
-* No atomic tests have been contributed in this category but they test definition format is universal enough to support this kind of test in the future.
+* No atomic tests have been contributed in this category but the test definition format is universal enough to support this kind of test in the future.
 
 Where can I go to learn more?
