@@ -31,6 +31,28 @@ If you would like to add a brand new atomic test, you can write the atomic test 
 
 # Use Git Command Line
 
+```bash
+# Clone your fork of the Red Canary Atomic Red Team Repository
+git clone https://github.com/<your-github-username>/atomic-red-team.git
+​
+# Change directories into your cloned repository
+cd atomic-red-team
+​
+# Set your origin (your fork) and your upstream (Red Canary's repo)
+# You have to do this every time you re-clone your repo, which likely is not often
+git remote set-url origin https://github.com/<your-github-username>/atomic-red-team.git
+git remote add upstream https://github.com/redcanaryco/atomic-red-team.git
+​
+# Update your forked master branch to match red canary's repo
+# Do this right before creating a feature branch and working on it
+git checkout master
+git fetch --all
+git rebase upstream/master
+git push origin master
+​
+# Create a new branch from master to work on your new feature and switch to it
+git checkout -b my-branch
+```
 # Atomic Test Design Guidelines
 * Markdown/yaml/src/bin
 * Output file name with T# in it
