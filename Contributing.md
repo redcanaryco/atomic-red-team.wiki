@@ -68,17 +68,21 @@ git push origin <branch-name>
 Remember that the goal is to synchronize your master branch with Red Canary's master branch immediately before creating a feature branch. It is best to always make your changes to a branch other than master branch. Therefore, you should expect to repeat the steps from "Update your forked master branch to match Red Canary's repo" and below often (immediately before working on each new feature or addition).
 
 # Atomic Test Design Guidelines
-* Atomic Folder Structure
+* Atomic folder structure
   * Each Technique Folder (e.g. T1003) will have one yaml file and one markdown file. It will optionally contain a `bin` and/or `src` folder. The `bin` folder should contain any supporting files that are binary files and the `src` directory should contain any supporting files that are human readable.
 * Provide source for binary files
   * If you have created a custom binary for an atomic test, please provide the source code for it in the `src` folder if possible.
 * Avoid committing tools and scripts to this repository that live elsewhere
-  * Instead of copying a tool from another repository and committing into this repository, use [prereq_commands]() to automatically pull down these tools from their original source as needed. This avoids copyright issues and excessive tripping of alerts when simply installing Atomic Red Team.
+  * Instead of copying a tool from another repository and committing into this repository, use prereq_commands to automatically pull down these tools from their original source as needed. This avoids copyright issues and excessive tripping of alerts when simply installing Atomic Red Team. See the [yaml spec file](https://github.com/redcanaryco/atomic-red-team/blob/master/atomic_red_team/spec.yaml) for more details on how dependencies and prereq commands are intended to work.
 * Output file name with T# in it
-* prereqs are intended to be onetime items (needed once and not removed by cleanup commands)
-* cleanup commands should not show errors when run multiple times
-* Descriptive test names
+* Dependencies (aka Prereqs)
+  * Prereqs allow a user to validate that the system they are about to run the test on has the files and programs needed in order to successfully execute the test. Prereqs or expected to only need to be installed once per host and should not be removed by cleanup commands.
+* Cleanup commands
+  * Cleanup commands should be able to be run multiple times in a row without generating error messages to the user. This can be accomplished in most cases by using `-ErrorAction Ignore` in PowerShell or piping output to nul from the command prompt. The most common cleanup command is to delete a file, so running the cleanup command when that file doesn't exist should just silently continue.
+* Use descriptive test names
+  * The name of the atomic test should be descriptive enough to give a basic understanding of what the test does. Basic names like "PowerShell" or "Recon" should be expanded to give a better indication of what the test does and to distinguish it from other tests.
 * Test description with blog links and “what to look for”
 * Work out of the box (environment vars, input args)
 * You can commit to that same branch and it will become part of the same PR (no need to close PR and open a new one)
 * No need to edit and sumbit T####.md files, they are automatically generated.
+* Auto generated guid
