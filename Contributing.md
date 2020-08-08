@@ -68,7 +68,8 @@ git push origin <branch-name>
 Remember that the goal is to synchronize your master branch with Red Canary's master branch immediately before creating a feature branch. It is best to always make your changes to a branch other than master branch. Therefore, you should expect to repeat the steps from "Update your forked master branch to match Red Canary's repo" and below often (immediately before working on each new feature or addition).
 
 # Atomic Test Design Guidelines
-* Markdown/yaml/src/bin
+* Atomic Folder Structure
+  * Each Technique Folder (e.g. T1003) will have one yaml file and one markdown file. It will optionally contain a `bin` and/or `src` directory. The `bin` for should contain any supporting files that are binary files and the `src` directory should contain any supporting files that are human readable.
 * Output file name with T# in it
 * Descriptive test names
 * Test description with blog links and “what to look for”
