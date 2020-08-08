@@ -73,7 +73,7 @@ Remember that the goal is to synchronize your master branch with Red Canary's ma
 * Provide source for binary files
   * If you have created a custom binary for an atomic test, please provide the source code for it in the `src` folder if possible.
 * Avoid committing tools and scripts to this repository that live elsewhere
-  * Instead of copying a tool from another repository and committing into this repository, use prereq_commands to automatically pull down these tools from their original source as needed. This avoids copyright issues and excessive tripping of alerts when simply installing Atomic Red Team. See the [yaml spec file](https://github.com/redcanaryco/atomic-red-team/blob/master/atomic_red_team/spec.yaml) for more details on how dependencies and prereq commands are intended to work.
+  * Instead of copying a tool from another repository or online source and committing into this repository, use prereq_commands to automatically pull down these tools from their original source as needed. This avoids copyright issues and excessive tripping of alerts when simply installing Atomic Red Team. See the [yaml spec file](https://github.com/redcanaryco/atomic-red-team/blob/master/atomic_red_team/spec.yaml) for more details on how dependencies and prereq commands are intended to work.
 * Include Technique number in output file name 
   * If your test writes an output file to disk, use the technique number (e.g. T1103.001) in the file name to help distinguish it from other output files.
 * Dependencies (aka Prereqs)
@@ -86,9 +86,11 @@ Remember that the goal is to synchronize your master branch with Red Canary's ma
   * Please describe what the test does AND what the user should look for to determine if the test ran successfully. If possible, include a link to a web page with more information about the attack.
 * Tests should work out-of-the-box
   * Make every effort to make a test work by default for anyone. This can be facilitated by using environment variables to specify a user or known path instead of hard-coding them into the test.
-* Edit an existing PR
-* Auto generated guid
+* Input Arguments
+  * Use input arguments for items that the executor of the test is likely to want to customize.
 
 # Hints and Tips
+* Edit an existing PR
   * If you find that you need to make a change to a PR that you have already submitted (but has not yet been merged), you can simply push a change to the same branch and it will automatically become part of that PR. You do not need to close the PR and create a new one.
-
+* Auto generated guid
+  * When an atomic test is first merged into the official repository is will be assigned a unique guid which you can find in the yaml file as the `auto_generated_guid` element. When submitting a new test, do not include this yaml attribute and it will be added for you when merged. If you are working with a pre-existing test, do not remove or edit the auto_generated_guid.
