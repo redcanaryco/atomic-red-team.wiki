@@ -17,9 +17,11 @@ Another helpful thing that the automated scripts do is build those beautiful mar
 After your PR has passed the automated checks you will see the "All checks have passed" message as shown below.
 ![image](https://user-images.githubusercontent.com/22311332/89719092-f608c580-d981-11ea-97ed-bdddcff9c105.png)
 
-The messages in red indicate that merging is blocked until the PR has been reviewed and approved by on of the project maintainers. Your contribution will not become a part of the official project until it has been both approved and merged by a maintainer. Check back on your PR regularly as a maintainer may post comments or request changes to your PR before they will approve it.
+The messages in red indicate that merging is blocked until the PR has been reviewed and approved by one of the project maintainers. Your contribution will not become a part of the official project until it has been both approved and merged by a maintainer. Check back on your PR regularly as a maintainer may post comments or request changes to your PR before they will approve it.
 
 # Create Basic PR through the Web Interface
+
+You can make a quick fix to an existing test by using the GitHub web interface. This is a good technique to use if you are simply fixing a typo or making a description more verbose or clear for an existing test. This [5 minute video](https://youtu.be/EvDYc5oWxdI) walks you through the process of submitting a simple PR in this way.
 
 # Create New Atomic and Submit PR through the Web Interface
 
