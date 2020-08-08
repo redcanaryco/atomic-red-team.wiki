@@ -86,7 +86,7 @@ Remember that the goal is to synchronize your master branch with Red Canary's ma
   * Please describe what the test does AND what the user should look for to determine if the test ran successfully. If possible, include a link to a web page with more information about the attack.
 * Tests should work out-of-the-box
   * Make every effort to make a test work by default for anyone. This can be facilitated by using environment variables to specify a user or known path instead of hard-coding them into the test.
-* Input Arguments
+* Use input arguments
   * Use input arguments for items that the executor of the test is likely to want to customize.
 
 # Hints and Tips
