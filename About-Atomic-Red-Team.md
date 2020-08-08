@@ -2,7 +2,7 @@
 
 Atomic Red Team allows every security team to test their controls by executing simple
 "atomic tests" that exercise the same techniques used by adversaries (all mapped to
-[Mitre's ATT&CK](https://attack.mitre.org/wiki/Main_Page)).
+[MITRE ATT&CK](https://attack.mitre.org/wiki/Main_Page)).
 
 ## Philosophy
 
