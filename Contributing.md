@@ -77,14 +77,18 @@ Remember that the goal is to synchronize your master branch with Red Canary's ma
 * Include Technique number in output file name 
   * If your test writes an output file to disk, use the technique number (e.g. T1103.001) in the file name to help distinguish it from other output files.
 * Dependencies (aka Prereqs)
-  * Prereqs allow a user to validate that the system they are about to run the test on has the files and programs needed in order to successfully execute the test. Prereqs or expected to only need to be installed once per host and should not be removed by cleanup commands.
+  * Prereqs allow a user to validate that the system they are about to run the test on has the files and programs needed in order to successfully execute the test. Prereqs are expected to only need to be installed once per host and should not be removed by cleanup commands. If needed files and programs come on the operating system by default, then there is generally no need to write a dependency check for it.
 * Cleanup commands
   * Cleanup commands should be able to be run multiple times in a row without generating error messages to the user. This can be accomplished in most cases by using `-ErrorAction Ignore` in PowerShell or piping output to nul from the command prompt. The most common cleanup command is to delete a file, so running the cleanup command when that file doesn't exist should just silently continue.
 * Use descriptive test names
   * The name of the atomic test should be descriptive enough to give a basic understanding of what the test does. Basic names like "PowerShell" or "Recon" should be expanded to give a better indication of what the test does and to distinguish it from other tests.
 * Test descriptions
-  * Please describe what the test does AND what the user should look for to determine if the test ran succesfully. If possible, include a link to a web page with more information about the attack.
-* Work out of the box (environment vars, input args)
-* You can commit to that same branch and it will become part of the same PR (no need to close PR and open a new one)
-* No need to edit and sumbit T####.md files, they are automatically generated.
+  * Please describe what the test does AND what the user should look for to determine if the test ran successfully. If possible, include a link to a web page with more information about the attack.
+* Tests should work out-of-the-box
+  * Make every effort to make a test work by default for anyone. This can be facilitated by using environment variables to specify a user or known path instead of hard-coding them into the test.
+* Edit an existing PR
 * Auto generated guid
+
+# Hints and Tips
+  * If you find that you need to make a change to a PR that you have already submitted (but has not yet been merged), you can simply push a change to the same branch and it will automatically become part of that PR. You do not need to close the PR and create a new one.
+
