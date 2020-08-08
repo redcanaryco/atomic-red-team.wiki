@@ -58,7 +58,7 @@ git push origin master
 git checkout -b <branch-name>
 
 # Add and commit your new/modified files to your local branch (not on the web), use "git status" to see what is new/changed
-git add /path/to/new/changed/file.yaml
+git add /path/to/new/changed/file.yaml    # repeat for multiple files as needed
 git commit -m "This should be a short message describing what changed."
 
 # Push the changes out to your repository residing in GitHub on the web
