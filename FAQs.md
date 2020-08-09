@@ -24,7 +24,7 @@ There will always be things that red teams can do that can't be scripted in the 
 
 You can manually chain tests together by running individual atomic tests back to back but there is no automated solution for emulating a specific attack group as a whole. But stayed tuned, this feature has been requested and is in the works.
 
-## Can I run an Atomic Red Team test on a remote machine, where Atomic Red Team is not installed?
+## Can I run an Atomic Red Team test on a remote machine where Atomic Red Team is not installed?
 
 ## Is there a notification when new atomic tests are added?
 
