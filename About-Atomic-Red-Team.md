@@ -16,7 +16,7 @@ For more information on atomic test coverage checkout out the other Markdown, CS
 There are several folders in the repository but the most important one is the "atomics" folder, because that is where all of the atomic tests are defined. A description of the folders is given below, but the majority of people interacting with the project just need to know about the "atomics" folder.
 
 ### The "atomics" folder
-The atomics folder contains all the atomic test definition files. They are organized in folders by their MITRE ATT&CK technique numbers (or T#, e.g. T1003.001).
+The [atomics folder](https://github.com/redcanaryco/atomic-red-team/tree/master/atomics) contains all the atomic test definition files. They are organized in folders by their MITRE ATT&CK technique numbers (or T#, e.g. T1003.001).
 
 ![image](https://user-images.githubusercontent.com/22311332/89959333-666d4c00-dbf9-11ea-85e8-49ef5e532716.png)
 
@@ -24,8 +24,16 @@ Inside of each Technique folder is the test definition file in YAML format, and 
 
 ![image](https://user-images.githubusercontent.com/22311332/89959356-78e78580-dbf9-11ea-948b-2f9b74081319.png)
 
+Try clicking on one of the markdown files to see the atomic tests, such as [T1003.001.md](https://github.com/redcanaryco/atomic-red-team/blob/master/atomics/T1003.001/T1003.001.md) that are included in that folder.
+
 ### The "execution-frameworks" folder
+The [execution-frameworks folder](https://github.com/redcanaryco/atomic-red-team/tree/master/execution-frameworks) links you to tools that you can use to automatically execute atomic tests as they are defined in the atomics folder.
+
 ### The "bin" folder
+The [bin folder]()
 ### The "docs" folder
+The [docs folder]()
 ### The "atomic_red_team" folder (atomic-red-team/atomic_red_team)
+The [atomic_red_team folder]()
 ### The "ARTifacts" folder
+The [ARTifacts folder]()
