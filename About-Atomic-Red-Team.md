@@ -10,6 +10,8 @@ The colored items on the matrix indicate that at least one atomic test exists fo
 
 ![image](https://user-images.githubusercontent.com/22311332/89958984-9c5e0080-dbf8-11ea-8e5a-7a053c0432bf.png)
 
+For more information on atomic test coverage checkout out the other Markdown, CSV, and YAML indexes in [the Indexes folder](https://github.com/redcanaryco/atomic-red-team/tree/master/atomics/Indexes).
+
 ## The Github Repository Structure
 ### The "atomics" folder
 ### The "execution-frameworks" folder
