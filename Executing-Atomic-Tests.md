@@ -1,8 +1,8 @@
 # Things to Consider before Execute an Atomic Test
-* Get Permission
-* Use a test lab (download windows VM, Detection Lab or Splunk Attack Range)
-* Use a reperesentative test system
-* Consider disabling blocking controls
+* Make sure that you have permission from system owners to test.
+* As an initial test lab, consider downloading using a Virtual Machine. Microsoft has easy to download and use Virtual Machines [here](https://developer.microsoft.com/en-us/windows/downloads/virtual-machines/). If you want a test lab with an Active Directory domain, multiple systems and central logging in place consider using [Detection Lab](https://github.com/clong/DetectionLab) or the [Splunk Attack Range](https://github.com/splunk/attack_range).
+* When you are ready, set up a test machine that would be similar to the build in your environment. Be sure you have your collection/EDR solution in place, and that the endpoint is checking in and active.
+* Consider disabling blocking controls as part of your testing. "Prevention is ideal, but detection is a must!" 
 
 # Execute an Atomic Test Manually
 
