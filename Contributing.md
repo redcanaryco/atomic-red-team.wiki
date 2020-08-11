@@ -3,6 +3,7 @@ Contributing to Atomic Red Team comes with a variety of benefits to build your c
 * [Become Familiar with Tools and tech](https://redcanary.com/blog/breaking-into-infosec-atomic-red-team/#becoming-familiar-with-tools)
 * [Hone your Analytical Skill set](https://redcanary.com/blog/breaking-into-infosec-atomic-red-team/#honing-analytical-skills)
 * [Network with Professionals](https://redcanary.com/blog/breaking-into-infosec-atomic-red-team/#networking)
+
 Atomic Red Team is an open-source, community developed resource. A GitHub repository is used to host the project and
  make it easy for multiple people to contribute using pull requests. A pull request (PR) is a way of requesting that a change or be added into the official repository. You must have an account on GitHub to submit a PR. Please review our [Code of Conduct](https://github.com/redcanaryco/atomic-red-team/blob/master/CODE_OF_CONDUCT.md) and [License](https://github.com/redcanaryco/atomic-red-team/blob/master/LICENSE.txt) before contributing.
 
