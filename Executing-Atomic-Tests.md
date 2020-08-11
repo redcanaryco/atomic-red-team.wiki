@@ -8,7 +8,7 @@
 
 We could browse through the list of available atomic tests and pick one to execute like [the one below](https://github.com/redcanaryco/atomic-red-team/blob/master/atomics/T1218.010/T1218.010.md#atomic-test-1---regsvr32-local-com-scriptlet-execution).
 
-![image](https://user-images.githubusercontent.com/22311332/89957415-92d29980-dbf4-11ea-888d-dfa5fce7cfc3.png)
+![image](https://user-images.githubusercontent.com/22311332/89958445-14c3c200-dbf7-11ea-85f1-bb52d2245286.png)
 
 This test is pretty straight forward, we see that there is just one attack command that we should execute from the command prompt to emulate this attack. We can simply copy and paste the command (after substituting in the #{filename} input argument as follows:
 ```
