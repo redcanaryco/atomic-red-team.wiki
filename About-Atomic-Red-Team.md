@@ -6,7 +6,9 @@ We can visualize how well Atomic Red Team covers the MITRE ATT&CK TTPs by viewin
 * [Linux](https://mitre-attack.github.io/attack-navigator/enterprise/#layerURL=https://raw.githubusercontent.com/redcanaryco/atomic-red-team/master/atomics/Indexes/Attack-Navigator-Layers/art-navigator-layer-linux.json)
 * [macOS](https://mitre-attack.github.io/attack-navigator/enterprise/#layerURL=https://raw.githubusercontent.com/redcanaryco/atomic-red-team/master/atomics/Indexes/Attack-Navigator-Layers/art-navigator-layer-macos.json)
 
-Talk about showing test coverage with ATT&CK Navigator
+The colored items on the matrix indicate that at least one atomic test exists for the given technique.
+
+![image](https://user-images.githubusercontent.com/22311332/89958984-9c5e0080-dbf8-11ea-8e5a-7a053c0432bf.png)
 
 ## The Github Repository Structure
 ### The "atomics" folder
