@@ -25,4 +25,6 @@ Three key beliefs made up the Atomic Red Team charter:
   their desk every day. Even we at Red Canary only come across a fraction of the possible techniques being used,
   which makes the community working together essential to making us all better.
 
+## Getting Started
+
 Use the menu in the sidebar on the right to learn more about executing tests, contributing and more!
