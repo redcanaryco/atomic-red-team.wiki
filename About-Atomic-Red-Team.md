@@ -13,7 +13,17 @@ The colored items on the matrix indicate that at least one atomic test exists fo
 For more information on atomic test coverage checkout out the other Markdown, CSV, and YAML indexes in [the Indexes folder](https://github.com/redcanaryco/atomic-red-team/tree/master/atomics/Indexes).
 
 ## The Github Repository Structure
+There are several folders in the repository but the most important one is the "atomics" folder, because that is where all of the atomic tests are defined. A description of the folders is given below, but the majority of people interacting with the project just need to know about the "atomics" folder.
+
 ### The "atomics" folder
+The atomics folder contains all the atomic test definition files. They are organized in folders by their MITRE ATT&CK technique numbers (or T#, e.g. T1003.001).
+
+![image](https://user-images.githubusercontent.com/22311332/89959333-666d4c00-dbf9-11ea-85e8-49ef5e532716.png)
+
+Inside of each Technique folder is the test definition file in YAML format, and another version of the same information in a markdown (md) file. The markdown files are provided as a convenience because they are friendlier to read. The technique folder may optionally contain a `src` and `bin` directory as well for supporting files. 
+
+![image](https://user-images.githubusercontent.com/22311332/89959356-78e78580-dbf9-11ea-948b-2f9b74081319.png)
+
 ### The "execution-frameworks" folder
 ### The "bin" folder
 ### The "docs" folder
