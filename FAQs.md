@@ -31,7 +31,7 @@ Yes! You can find a listing of [Linux tests here](https://github.com/redcanaryco
 
 ## Couldn't AV vendors use this tool too and render it useless?
 It is possible, if not probable, that AV vendors could use the Atomic Red Team project to build weak detections, giving an impression of better attack coverage than they really have. An example of a weak detection would be alerting on any file executed out of the default installation directory of "C:\AtomicRedTeam" or downloaded from this GitHub repository. The primary suggestion for dealing with this would be to use
- [Input Arguments](https://github.com/redcanaryco/invoke-atomicredteam/wiki/Specify-Custom-Input-Arguments) when defining atomic tests. This allows the user to specify a custom URL to download files from or otherwise change-up the known Atomic Red team signature in an unpredictable way.
+ [Input Arguments](https://github.com/redcanaryco/invoke-atomicredteam/wiki/Specify-Custom-Input-Arguments) when defining atomic tests. This allows the user to specify a custom URL to download files from or otherwise change-up the known Atomic Red team signature at run time in an unpredictable way.
 
 ## Does Atomic Red Team negate the need for a traditional red team?
 
