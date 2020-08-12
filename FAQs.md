@@ -23,7 +23,7 @@ The best place to start is right here on the [Atomic Red Team Wiki](https://gith
 
 ## Are there Atomic Tests for Linux and macOS?
 
-YES, you can find a listing of [Linux tests here](https://github.com/redcanaryco/atomic-red-team/blob/master/atomics/Indexes/Indexes-CSV/linux-index.csv) and [macOS tests here](https://github.com/redcanaryco/atomic-red-team/blob/master/atomics/Indexes/Indexes-CSV/macos-index.csv).
+Yes! You can find a listing of [Linux tests here](https://github.com/redcanaryco/atomic-red-team/blob/master/atomics/Indexes/Indexes-CSV/linux-index.csv) and [macOS tests here](https://github.com/redcanaryco/atomic-red-team/blob/master/atomics/Indexes/Indexes-CSV/macos-index.csv).
 
 ## How did the Atomic Red Team project get started?
 
