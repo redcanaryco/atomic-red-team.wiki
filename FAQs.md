@@ -27,6 +27,8 @@ Yes! You can find a listing of [Linux tests here](https://github.com/redcanaryco
 
 ## How did the Atomic Red Team project get started?
 
+For some history on how this project got started, see the ["Looking Back"](https://redcanary.com/blog/atomic-red-team-1-year-lookback/) blog post on the subject.
+
 ## What does Red Canary do?
 
 [Red Canary](https://redcanary.com/) provides managed detection and response, open source tools, and education for the information security community.
