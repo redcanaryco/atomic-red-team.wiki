@@ -115,8 +115,10 @@ Remember that the goal is to synchronize your master branch with Red Canary's ma
 Adding dependencies to atomic tests allow users to check if their system meets the pre-requisites required to successfully execute a test. When possible, it also defines commands the the user can run to satisfy the prereqs and thus be able to run the test. Some examples are included below that may help you develop prerequisites for your own tests.
 #### PowerShell
 * [Download a zip file and extract to a folder](https://github.com/redcanaryco/atomic-red-team/blob/master/atomics/T1003.004/T1003.004.md#atomic-test-1---dumping-lsa-secrets)
+* [Check if file exists](https://github.com/redcanaryco/atomic-red-team/blob/master/atomics/T1070.006/T1070.006.md#atomic-test-5---windows---modify-file-creation-timestamp-with-powershell)
 #### Command Prompt
 * [Download an executable](https://github.com/redcanaryco/atomic-red-team/blob/99a4e8850a1051220cf05e84cd20cd78f11f79e7/atomics/T1560.001/T1560.001.md#atomic-test-1---compress-data-for-exfiltration-with-rar)
+* [Check if a file exists](https://github.com/redcanaryco/atomic-red-team/blob/99a4e8850a1051220cf05e84cd20cd78f11f79e7/atomics/T1560.001/T1560.001.md#atomic-test-1---compress-data-for-exfiltration-with-rar)
 
 ## Cleanup Commands
 Ideally, users can run cleanup commands multiple times in a row without receiving unnecessary errors. For example, if the cleanup command is trying to delete a file that has already been deleted it should just silently continue.
