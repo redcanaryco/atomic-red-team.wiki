@@ -19,6 +19,8 @@ The colored items on the matrix indicate that at least one atomic test exists fo
 
 ## How can I get started?
 
+The best place to start is right here on the [Atomic Red Team Wiki](https://github.com/redcanaryco/atomic-red-team/wiki). For interactive questions and support join us on the [Atomic Red Team Slack Workspace](https://slack.atomicredteam.io/).
+
 ## Are there Atomic Tests for Linux and macOS?
 
 ## How did the Atomic Red Team project get started?
