@@ -119,6 +119,7 @@ Adding dependencies to atomic tests allow users to check if their system meets t
 #### Command Prompt
 * [Download an executable](https://github.com/redcanaryco/atomic-red-team/blob/99a4e8850a1051220cf05e84cd20cd78f11f79e7/atomics/T1560.001/T1560.001.md#atomic-test-1---compress-data-for-exfiltration-with-rar)
 * [Check if a file exists](https://github.com/redcanaryco/atomic-red-team/blob/99a4e8850a1051220cf05e84cd20cd78f11f79e7/atomics/T1560.001/T1560.001.md#atomic-test-1---compress-data-for-exfiltration-with-rar)
+* [Check a registry key](https://github.com/redcanaryco/atomic-red-team/blob/7e4580a1e80310ca5e6652a3e54a633143290526/atomics/T1003.003/T1003.003.md#atomic-test-1---create-volume-shadow-copy-with-ntdsdit)
 
 ## Cleanup Commands
 Ideally, users can run cleanup commands multiple times in a row without receiving unnecessary errors. For example, if the cleanup command is trying to delete a file that has already been deleted it should just silently continue.
