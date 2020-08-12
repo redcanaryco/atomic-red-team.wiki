@@ -45,6 +45,8 @@ You can manually chain tests together by running individual atomic tests back to
 
 ## Can I run an Atomic Red Team test on a remote machine where Atomic Red Team is not installed?
 
+Yes! Take a look at the [Remote test execution](https://github.com/redcanaryco/invoke-atomicredteam/wiki/Execute-Atomic-Tests-(Remote)) section of the [Invoke-AtomicRedTeam Wiki](https://github.com/redcanaryco/invoke-atomicredteam/wiki).
+
 ## Is there a notification when new atomic tests are added?
 
 The [Atomic Red Team Slack Workspace](https://slack.atomicredteam.io/) has a public channel called "atomic-git" where notifications for all contributions are posted.
