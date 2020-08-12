@@ -120,7 +120,7 @@ Adding dependencies to atomic tests allow users to check if their system meets t
 
 ## Cleanup Commands
 Ideally, users can run cleanup commands multiple times in a row without receiving unnecessary errors. For example, if the cleanup command is trying to delete a file that has already been deleted it should just silently continue.
-### PowerShell
+#### PowerShell
 * [Ignoring errors during cleanup](https://github.com/redcanaryco/atomic-red-team/blob/master/atomics/T1119/T1119.md#atomic-test-3---recon-information-for-export-with-powershell)
-### Command Prompt
+#### Command Prompt
 [Ignoring errors during cleanup](https://github.com/redcanaryco/atomic-red-team/blob/master/atomics/T1119/T1119.md#atomic-test-4---recon-information-for-export-with-command-prompt)
