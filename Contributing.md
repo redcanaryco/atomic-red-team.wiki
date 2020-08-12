@@ -110,7 +110,7 @@ Remember that the goal is to synchronize your master branch with Red Canary's ma
 * Join the Atomic Red Team Slack workspace
   * The [Atomic Red Team Slack workspace](https://slack.atomicredteam.io/) is a friendly community full people anxious to help answer even the most basic questions.
 
-# Useful Coding
+# Useful Coding Examples
  Examples
 ## Dependencies (Prereqs)
 Adding dependencies to atomic tests allow users to check if their system meets the pre-requisites required to successfully execute a test. When possible, it also defines commands the the user can run to satisfy the prereqs and thus be able to run the test. Some examples are included below that may help you develop prerequisites for your own tests.
