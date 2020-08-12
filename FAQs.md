@@ -6,7 +6,7 @@ You may also like to watch this 15 minute [Atomic Red Team introduction video](h
 
 ## How can Atomic Red Team help me?
 
-Atomic Red Team serves many needs: validating visibility, testing detection coverage, and emulating adversary behaviors. However, it’s increasingly clear that while the platform was designed with the intention of helping security teams execute simple red team exercises (as the name implies), it may be just as useful as an educational resource. Check out [this blog post](https://redcanary.com/blog/breaking-into-infosec-atomic-red-team/) to see how it can help you gain development experience, become familiar with tools and tech, hone your analytical skill set, and network with other security professionals.
+Atomic Red Team serves many needs: validating visibility, testing detection coverage, and emulating adversary behaviors. However, it’s increasingly clear that while the platform was designed with the intention of helping security teams execute simple red team exercises (as the name implies), it may be just as useful as an educational resource. Check out [this blog post](https://redcanary.com/blog/breaking-into-infosec-atomic-red-team/) to see how it can help you gain development experience, become familiar with tools and tech, hone your analytical skill set, and even network with other security professionals.
 
 ## How well does Atomic Red Team cover the MITRE ATT&CK Techniques?
 We can visualize how well Atomic Red Team covers the MITRE ATT&CK TTPs by viewing the available atomic tests on the MITRE ATT&CK Navigator.
