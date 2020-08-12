@@ -114,3 +114,7 @@ Remember that the goal is to synchronize your master branch with Red Canary's ma
 ## Dependencies (Prereqs)
 Adding dependencies to atomic tests allow users to check if their system meets the pre-requisites required to successfully execute a test. When possible, it also defines commands the the user can run to satisfy the prereqs and thus be able to run the test. Some examples are included below that may help you develop prerequisites for your own tests.
 * [Download a zip file and extract to a folder (PowerShell)](https://github.com/redcanaryco/atomic-red-team/blob/master/atomics/T1003.004/T1003.004.md#atomic-test-1---dumping-lsa-secrets)
+
+## Cleanup Commands
+* [Ignoring errors during cleanup (PowerShell)](https://github.com/redcanaryco/atomic-red-team/blob/master/atomics/T1119/T1119.md#atomic-test-3---recon-information-for-export-with-powershell)
+[Ignoring errors during cleanup (command prompt)](https://github.com/redcanaryco/atomic-red-team/blob/master/atomics/T1119/T1119.md#atomic-test-4---recon-information-for-export-with-command-prompt)
