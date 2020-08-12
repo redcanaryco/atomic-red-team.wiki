@@ -109,3 +109,8 @@ Remember that the goal is to synchronize your master branch with Red Canary's ma
   * When you submit a PR, some scripts will validate your yaml files and generate the markdown files in the cloud. If you want to validate or generate the markdown files locally you can use Ruby to execute the `validate-atomics.rb` and `generate-atomic-docs.rb` from the `bin` directory.
 * Join the Atomic Red Team Slack workspace
   * The [Atomic Red Team Slack workspace](https://slack.atomicredteam.io/) is a friendly community full people anxious to help answer even the most basic questions.
+
+# Useful Examples
+## Dependencies (Prereqs)
+Adding dependencies allow users to check if their system meets the pre-requisites required to successfully execute a test. When possible, it also defines commands the the user can run to satisfy the prereqs and thus be able to run the test. Some examples are included below that may help you develop prerequisites for your own tests.
+* [Download a zip file and extract to a folder (PowerShell)](https://github.com/redcanaryco/atomic-red-team/blob/master/atomics/T1003.004/T1003.004.md#atomic-test-1---dumping-lsa-secrets)
