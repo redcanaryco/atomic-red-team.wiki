@@ -123,4 +123,4 @@ Ideally, users can run cleanup commands multiple times in a row without receivin
 #### PowerShell
 * [Ignoring errors during cleanup](https://github.com/redcanaryco/atomic-red-team/blob/master/atomics/T1119/T1119.md#atomic-test-3---recon-information-for-export-with-powershell)
 #### Command Prompt
-[Ignoring errors during cleanup](https://github.com/redcanaryco/atomic-red-team/blob/master/atomics/T1119/T1119.md#atomic-test-4---recon-information-for-export-with-command-prompt)
+* [Ignoring errors during cleanup](https://github.com/redcanaryco/atomic-red-team/blob/master/atomics/T1119/T1119.md#atomic-test-4---recon-information-for-export-with-command-prompt)
