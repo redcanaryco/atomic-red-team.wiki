@@ -7,6 +7,13 @@ Atomic Red Team is a library of simple tests that every security team can execut
 Atomic Red Team serves many needs: validating visibility, testing detection coverage, and emulating adversary behaviors. However, it’s increasingly clear that while the platform was designed with the intention of helping security teams execute simple red team exercises (as the name implies), it may be just as useful as an educational resource. Check out [this blog post](https://redcanary.com/blog/breaking-into-infosec-atomic-red-team/) to see how it can help you gain development experience, become familiar with tools and tech, hone your analytical skill set, and network with other security professionals.
 
 ## How well does Atomic Red Team cover the MITRE ATT&CK Techniques?
+We can visualize how well Atomic Red Team covers the MITRE ATT&CK TTPs by viewing the available atomic tests on the MITRE ATT&CK Navigator.
+* [All Operating Systems](https://mitre-attack.github.io/attack-navigator/enterprise/#layerURL=https://raw.githubusercontent.com/redcanaryco/atomic-red-team/master/atomics/Indexes/Attack-Navigator-Layers/art-navigator-layer.json)
+* [Windows](https://mitre-attack.github.io/attack-navigator/enterprise/#layerURL=https://raw.githubusercontent.com/redcanaryco/atomic-red-team/master/atomics/Indexes/Attack-Navigator-Layers/art-navigator-layer-windows.json)
+* [Linux](https://mitre-attack.github.io/attack-navigator/enterprise/#layerURL=https://raw.githubusercontent.com/redcanaryco/atomic-red-team/master/atomics/Indexes/Attack-Navigator-Layers/art-navigator-layer-linux.json)
+* [macOS](https://mitre-attack.github.io/attack-navigator/enterprise/#layerURL=https://raw.githubusercontent.com/redcanaryco/atomic-red-team/master/atomics/Indexes/Attack-Navigator-Layers/art-navigator-layer-macos.json)
+
+The colored items on the matrix indicate that at least one atomic test exists for the given technique.
 
 ## How can I get started?
 
