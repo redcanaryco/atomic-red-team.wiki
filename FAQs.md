@@ -1,6 +1,10 @@
 ## What is Atomic Red Team?
 
+Atomic Red Team is a library of simple tests that every security team can execute to test their controls. Tests are focused, have few dependencies, and are defined in a structured format that can be used by automation frameworks. Learn all about it [here](https://github.com/redcanaryco/atomic-red-team/wiki).
+
 ## How can Atomic Red Team help me?
+
+Atomic Red Team serves many needs: validating visibility, testing detection coverage, and emulating adversary behaviors. However, it’s increasingly clear that while the platform was designed with the intention of helping security teams execute simple red team exercises (as the name implies), it may be just as useful as an educational resource. Check out [this blog post](https://redcanary.com/blog/breaking-into-infosec-atomic-red-team/) to see how it can help you gain development experience, become familiar with tools and tech, hone your analytical skill set, and network with other security professionals.
 
 ## How well does Atomic Red Team cover the MITRE ATT&CK Techniques?
 
