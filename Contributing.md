@@ -84,7 +84,7 @@ Remember that the goal is to synchronize your master branch with Red Canary's ma
 * Avoid committing tools and scripts to this repository that live elsewhere
   * Instead of copying a tool from another repository or online source and committing into this repository, use prereq_commands to automatically pull down these tools from their original source as needed. This avoids copyright issues and excessive tripping of alerts when simply installing Atomic Red Team. See the [yaml spec file](https://github.com/redcanaryco/atomic-red-team/blob/master/atomic_red_team/spec.yaml) for more details on how dependencies and prereq commands are intended to work.
 * Use GitHub permanent links for files outside of this Repo
-  * If your test uses a tool from another GitHub repository, please refer to it by a [permanent GitHub link](https://docs.github.com/en/github/managing-files-in-a-repository/getting-permanent-links-to-files) so that it does not change unexpectedly. Permanent link include a specific commit ID and are static files that do not change.
+  * If your test downloads a tool from another GitHub repository, please refer to it by a [permanent GitHub link](https://docs.github.com/en/github/managing-files-in-a-repository/getting-permanent-links-to-files) so that it does not change unexpectedly. Permanent links include a specific commit ID and are static files that do not change.
 * Include Technique number in output file name 
   * If your test writes an output file to disk, use the technique number (e.g. T1103.001) in the file name to help distinguish it from other output files.
 * Dependencies (aka Prereqs)
