@@ -99,6 +99,8 @@ Remember that the goal is to synchronize your master branch with Red Canary's ma
   * Make every effort to make a test work by default for anyone. This can be facilitated by using environment variables to specify a user or known path instead of hard-coding them into the test.
 * Use input arguments
   * Use input arguments for items that the executor of the test is likely to want to customize.
+* sh vs bash executor
+  * It is preferred to use sh over the bash executor for Linux tests unless there is a compelling reason to use bash. This is because sh is required on al *nix distributions and is seldom functionally different.
 
 # Hints and Tips
 * The Invoke-AtomicRedTeam Wiki
