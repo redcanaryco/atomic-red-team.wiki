@@ -100,7 +100,7 @@ Remember that the goal is to synchronize your master branch with Red Canary's ma
 * Use input arguments
   * Use input arguments for items that the executor of the test is likely to want to customize.
 * sh vs bash executor
-  * It is preferred to use sh over the bash executor for Linux tests unless there is a compelling reason to use bash. This is because sh is required on al *nix distributions and is seldom functionally different.
+  * It is preferred to use the `sh` over the `bash` executor for Linux tests unless there is a compelling reason to use bash. This is because `sh` is installed by default on all *nix distributions.
 
 # Hints and Tips
 * The Invoke-AtomicRedTeam Wiki
