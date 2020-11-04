@@ -23,6 +23,8 @@ This is because every time a PR, or make a commit to a PR, some scripts run auto
 
 Another helpful thing that the automated scripts do is build those beautiful markdown files (.md) that describe the atomic test in a easily human-readable format. The markdown files are built from the test definition yaml files, which contain the same information, but are more machine readable than human readable.
 
+All of the indexes found in the [Indexes Folder](https://github.com/redcanaryco/atomic-red-team/tree/master/atomics/Indexes) are also automatically generated as part of the PR process, so you never need to manually update those or submit them with your PR.
+
 After your PR has passed the automated checks you will see the "All checks have passed" message as shown below.
 ![image](https://user-images.githubusercontent.com/22311332/89719092-f608c580-d981-11ea-97ed-bdddcff9c105.png)
 
