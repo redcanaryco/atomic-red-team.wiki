@@ -33,9 +33,6 @@ The `atomics` folder also contains one special folder called `Indexes` that list
   - MacOS [Matrix](https://github.com/redcanaryco/atomic-red-team/blob/master/atomics/Indexes/Matrices/macos-matrix.md) and tests by tactic ([md](https://github.com/redcanaryco/atomic-red-team/blob/master/atomics/Indexes/Indexes-Markdown/macos-index.md), [csv](https://github.com/redcanaryco/atomic-red-team/blob/master/atomics/Indexes/Indexes-CSV/macos-index.csv))
   - Linux [Matrix](https://github.com/redcanaryco/atomic-red-team/blob/master/atomics/Indexes/Matrices/linux-matrix.md) and tests by tactic ([md](https://github.com/redcanaryco/atomic-red-team/blob/master/atomics/Indexes/Indexes-Markdown/linux-index.md), [csv](https://github.com/redcanaryco/atomic-red-team/blob/master/atomics/Indexes/Indexes-CSV/linux-index.csv))
 
-### The "execution-frameworks" folder
-The [execution-frameworks folder](https://github.com/redcanaryco/atomic-red-team/tree/master/execution-frameworks) links you to tools that you can use to automatically execute atomic tests as they are defined in the atomics folder.
-
 ### The "bin" folder
 The [bin folder](https://github.com/redcanaryco/atomic-red-team/tree/master/bin) contains scripts that are automatically run when a pull request is merged, such as generating the markdown files from the yaml test definition files and generating unique test GUIDs for each test.
 ### The "docs" folder
