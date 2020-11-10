@@ -26,4 +26,4 @@ This is why we test! We want to identify visibility gaps and determine where we 
 
 # Execute an Atomic Test with and Execution Framework
 
-There are a variety of [Execution Frameworks](https://github.com/redcanaryco/atomic-red-team/tree/master/execution-frameworks) that automate the execution of the atomic tests defined in this repository. The most actively maintained and feature rich execution framework is the PowerShell [Invoke-AtomicRedTeam](https://github.com/redcanaryco/invoke-atomicredteam) framework. It works cross-platform for executing atomic tests locally or on remote machines. 
+There are a variety of Execution Frameworks that automate the execution of the atomic tests defined in this repository. The most actively maintained and feature rich execution framework is the PowerShell [Invoke-AtomicRedTeam](https://github.com/redcanaryco/invoke-atomicredteam) framework. It works cross-platform for executing atomic tests locally or on remote machines. There are also Python and GoLang versions developed by the community.
