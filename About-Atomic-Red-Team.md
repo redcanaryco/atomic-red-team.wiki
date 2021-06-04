@@ -8,7 +8,7 @@ We can visualize how well Atomic Red Team covers the MITRE ATT&CK TTPs by viewin
 
 The colored items on the matrix indicate that at least one atomic test exists for the given technique.
 
-![image](https://user-images.githubusercontent.com/22311332/89958984-9c5e0080-dbf8-11ea-8e5a-7a053c0432bf.png)
+![image](https://user-images.githubusercontent.com/22311332/120867829-fa751f00-c54f-11eb-998b-e5583aa9bb4b.png)
 
 For more information on atomic test coverage checkout out the other Markdown, CSV, and YAML indexes in [the Indexes folder](https://github.com/redcanaryco/atomic-red-team/tree/master/atomics/Indexes).
 
