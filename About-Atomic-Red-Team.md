@@ -39,5 +39,3 @@ The [bin folder](https://github.com/redcanaryco/atomic-red-team/tree/master/bin)
 The [docs folder](https://github.com/redcanaryco/atomic-red-team/tree/master/docs) contains the web page content for the [https://atomicredteam.io/](https://atomicredteam.io/) site.
 ### The "atomic_red_team" folder (atomic-red-team/atomic_red_team)
 The [atomic_red_team folder](https://github.com/redcanaryco/atomic-red-team/tree/master/atomic_red_team) contains a spec.yaml file that defines the expected format for the atomic test definition yaml files. It also contains the template for the markdown files and some other helper scripts.
-### The "ARTifacts" folder
-The [ARTifacts folder](https://github.com/redcanaryco/atomic-red-team/tree/master/ARTifacts) is a miscellaneous folder for things such as files and scripts shared during [Atomic Friday](https://redcanary.com/events/atomic-friday/) webcasts.
