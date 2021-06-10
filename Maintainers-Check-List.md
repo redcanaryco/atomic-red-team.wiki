@@ -9,3 +9,8 @@ Maintainers Check List
 8) Test names are descriptive. Descriptions explain what the atomic does and what success looks like. It should include links to relevant blogs and tools where applicable.
 9) Input arg defaults allow atomic to function on most systems without modification.
 10) Atomic test changes/additions are made to yaml file (and not **md** file since **md** file gets rewritten from the yaml by the Circle CI process at merge time)
+
+Lead Reviewer Assignments:
+* Linux/Macos - Carl (@Carl Petty on Slack)
+* Cloud - Bhavin (@Bhavin Patel on Slack)
+* Windows - Carrie Roberts (@OrOneEqualsOne on Slack)
