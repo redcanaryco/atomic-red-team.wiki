@@ -11,6 +11,6 @@ Maintainers Check List
 10) Atomic test changes/additions are made to yaml file (and not **md** file since **md** file gets rewritten from the yaml by the Circle CI process at merge time)
 
 Lead Reviewer Assignments:
-* Linux/Macos - Carl (@Carl Petty on Slack)
-* Cloud - Bhavin (@Bhavin Patel on Slack)
-* Windows - Carrie Roberts (@OrOneEqualsOne on Slack)
+* Linux/Macos - Carl (rc-grey on GitHub, @Carl Petty on Slack)
+* Cloud - Bhavin (patel-bhavin on Github, @Bhavin Patel on Slack)
+* Windows - Carrie Roberts (clr2of8 on GitHub, @OrOneEqualsOne on Slack)
