@@ -13,4 +13,4 @@ Maintainers Check List
 Lead Reviewer Assignments:
 * Linux/macOS - Carl (**rc-grey** on GitHub,**@Carl Petty** on Slack)
 * Cloud - Bhavin (**patel-bhavin** on Github, **@Bhavin Patel** on Slack)
-* Windows - Carrie Roberts (**clr2of8** on GitHub, @OrOneEqualsOne** on Slack)
+* Windows - Carrie Roberts (**clr2of8** on GitHub, **@OrOneEqualsOne** on Slack)
