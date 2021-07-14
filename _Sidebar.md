@@ -1,7 +1,0 @@
-* [Home](https://github.com/redcanaryco/atomic-red-team/wiki/)
-* [Getting Started](https://github.com/redcanaryco/atomic-red-team/wiki/Getting-started)
-* [Contributing to Atomic Red Team](https://github.com/redcanaryco/atomic-red-team/wiki/Contributing)
-* [APIs](https://github.com/redcanaryco/atomic-red-team/wiki/APIs)
-* [FAQs](https://github.com/redcanaryco/atomic-red-team/wiki/FAQs)
-* [Legacy links](https://github.com/redcanaryco/atomic-red-team/wiki/Legacy-links)
-* [Maintainer's Checklist](https://github.com/redcanaryco/atomic-red-team/wiki/Maintainers-Check-List)
