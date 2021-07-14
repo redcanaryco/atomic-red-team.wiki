@@ -1,30 +1,23 @@
-Atomic Red Team allows every security team to test their controls by executing simple
-"atomic tests" that exercise the same techniques used by adversaries (all mapped to
-[MITRE ATT&CK](https://attack.mitre.org)).
+Atomic Red Team is a library of simple tests that every security team can
+execute to test their controls. Tests are focused, have few dependencies, and
+are defined in a structured format that can be used by automation frameworks.
 
-## Philosophy
+## [Getting started](https://github.com/redcanaryco/atomic-red-team/wiki/Getting-started)
 
-Atomic Red Team is a library of simple tests that every security team can execute to test their controls. Tests are
-focused, have few dependencies, and are defined in a structured format that can be used by automation frameworks.
+All you need to know to execute atomic tests.
 
-Three key beliefs made up the Atomic Red Team charter:
-- **Teams need to be able to test everything from specific technical controls to outcomes.**
-  Our security teams do not want to operate with a “hopes and prayers” attitude toward detection. We need to know
-  what our controls and program can detect, and what it cannot. We don’t have to detect every adversary, but we
-  do believe in knowing our blind spots.
+## [Contributing to Atomic Red Team](https://github.com/redcanaryco/atomic-red-team/wiki/Contributing)
 
-- **We should be able to run a test in less than five minutes.**
-  Most security tests and automation tools take a tremendous amount of time to install, configure, and execute.
-  We coined the term "atomic tests" because we felt there was a simple way to decompose tests so most could be
-  run in a few minutes.
+A guide to submitting bug reports, feature requests, and new atomic tests.
 
-  The best test is the one you actually run.
+## [APIs](https://github.com/redcanaryco/atomic-red-team/wiki/APIs)
 
-- **We need to keep learning how adversaries are operating.**
-  Most security teams don’t have the benefit of seeing a wide variety of adversary types and techniques crossing
-  their desk every day. Even we at Red Canary only come across a fraction of the possible techniques being used,
-  which makes the community working together essential to making us all better.
+Information about the Atomic Red Team Ruby APIs.
 
-## Getting Started
+## [Frequently asked questions](https://github.com/redcanaryco/atomic-red-team/wiki/FAQs)
 
-Use the menu in the sidebar on the right to learn more about executing tests, contributing and more!
+Have a question? We've probably answered it here.
+
+## [Legacy links](https://github.com/redcanaryco/atomic-red-team/wiki/Legacy-links)
+
+Links to old stuff.
