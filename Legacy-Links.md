@@ -12,3 +12,6 @@ This page is dedicated to _legacy_ resources which existed in within the Atomic 
   * [Initial_Access](https://github.com/redcanaryco/atomic-red-team/tree/e88a1ea463964839e267dba74ec1cf7bf634ccbf/ARTifacts/Initial_Access)
   * [Labs](https://github.com/redcanaryco/atomic-red-team/tree/e88a1ea463964839e267dba74ec1cf7bf634ccbf/ARTifacts/Labs)
   * [Misc](https://github.com/redcanaryco/atomic-red-team/tree/e88a1ea463964839e267dba74ec1cf7bf634ccbf/ARTifacts/Misc)
+* Old Documentation
+  * [About-Atomic-Red-Team](https://github.com/redcanaryco/atomic-red-team/wiki/_About-Atomic-Red-Team)
+  * [Executing-Atomic-Tests](https://github.com/redcanaryco/atomic-red-team/wiki/_Executing-Atomic-Tests)
