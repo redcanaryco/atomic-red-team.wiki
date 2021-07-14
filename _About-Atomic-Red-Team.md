@@ -1,3 +1,8 @@
+***
+**[THIS CONTENT MAY BE OUT OF DATE - PLEASE SEE "[GETTING STARTED](https://github.com/redcanaryco/atomic-red-team/wiki/Getting-started)"]**
+***
+
+
 Atomic Red Team is a library of simple tests that every security team can execute to test their controls. Tests are focused, have few dependencies, and are defined in a structured format that can be used by automation frameworks.
 
 We can visualize how well Atomic Red Team covers the MITRE ATT&CK TTPs by viewing the available atomic tests on the MITRE ATT&CK Navigator.
