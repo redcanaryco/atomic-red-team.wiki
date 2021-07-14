@@ -1,5 +1,5 @@
 * [Home](https://github.com/redcanaryco/atomic-red-team/wiki/)
 * [Getting Started](https://github.com/redcanaryco/atomic-red-team/wiki/Getting-started)
 * [Contributing](https://github.com/redcanaryco/atomic-red-team/wiki/Contributing)
-* [Maintainer's Checklist](https://github.com/redcanaryco/atomic-red-team/wiki/Maintainers-Check-List)
 * [FAQs](https://github.com/redcanaryco/atomic-red-team/wiki/FAQs)
+* [Maintainer's Checklist](https://github.com/redcanaryco/atomic-red-team/wiki/Maintainers-Check-List)
