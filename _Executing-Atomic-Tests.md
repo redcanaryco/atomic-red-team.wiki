@@ -1,3 +1,8 @@
+***
+**[THIS CONTENT MAY BE OUT OF DATE - PLEASE SEE "[GETTING STARTED](https://github.com/redcanaryco/atomic-red-team/wiki/Getting-started)"]**
+***
+
+
 # Things to Consider Before Executing an Atomic Test
 * Make sure that you have permission from system owners to test.
 * To get familiar with Atomic Red Team, consider using a Virtual Machine. Microsoft has easy to download and use Virtual Machines [here](https://developer.microsoft.com/en-us/windows/downloads/virtual-machines/). If you want a test lab with an Active Directory domain, multiple systems and central logging in place consider using [Detection Lab](https://github.com/clong/DetectionLab) or the [Splunk Attack Range](https://github.com/splunk/attack_range).
