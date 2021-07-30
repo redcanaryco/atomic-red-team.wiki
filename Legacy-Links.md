@@ -15,3 +15,4 @@ This page is dedicated to _legacy_ resources which existed in within the Atomic 
 * Old Documentation
   * [About-Atomic-Red-Team](https://github.com/redcanaryco/atomic-red-team/wiki/_About-Atomic-Red-Team)
   * [Executing-Atomic-Tests](https://github.com/redcanaryco/atomic-red-team/wiki/_Executing-Atomic-Tests)
+  * [Legacy 'atomicredteam.io' Pages](https://github.com/redcanaryco/atomic-red-team/tree/eb84927b5fd62327ff1c127aeb7bb5acbc305a8f/docs)
