@@ -35,6 +35,8 @@ Use pull requests to submit changes to the repository for review. All pull
 requests are reviewed by the project maintainers and the continuous integration
 program [CircleCI](https://circleci.com/).
 
+Submitting a basic PR using the Web Interface is easier for beginners and more intuitive, but it is not ideal for making large or complicated changes affecting multiple files within the repository. For more information on how to get started using Git on the command line, we have provided a [walkthrough](https://github.com/redcanaryco/atomic-red-team/wiki/Git-Command-Line).
+
 ### Edit or add atomic tests
 
 There are two ways to create new atomic tests:
