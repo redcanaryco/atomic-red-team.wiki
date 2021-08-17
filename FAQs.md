@@ -17,6 +17,36 @@ to see how it can help you gain development experience, become familiar with
 tools and tech, hone your analytical skill set, and even network with other
 security professionals.
 
+## What use cases does Atomic Red Team cover?
+
+This list gives a few noteworthy use cases:
+
+- **Testing production security controls.** You might have one or more
+  security controls in production today, but do you know how they perform in the
+  face of specific adversary techniques? You can use Atomic Red Team to
+  introduce known adversary techniques in a specific order. Keep these questions
+  in mind:
+  - Are we receiving signals for all observable events?
+  - Are we receiving alerts for events that should occur with low frequency or
+    that have a high impact?
+- **Testing proof-of-concept product coverage.** You can use Atomic Red Team to
+  validate vendor claims, or measure the presence and quality of signals across
+  multiple products. Keep these questions in mind:
+  - Are we receiving signals for all observable events?
+  - Are we receiving alerts for events that should occur with low frequency or
+    that have a high impact?
+- **Testing your analysis team and processes.** It's critical that information
+  security leaders understand how their operational capacity—a combination of
+  technical controls, expertise, and response processes—perform in the face of a
+  determined adversary. Keep these questions in mind:
+  - Do one or more of our technical controls identify the test?
+  - Does detection depend on automated correlation? On human analysis?
+  - In any event, how quickly do we detect the activity?
+  - How long does it take us to contain, remediate, and recover?
+  - What is the signal-to-noise ratio for the detection criteria used to
+    identify the activity? Is it sustainable in conjunction with the criteria
+    required to cover a greater percentage of the ATT&CK matrix?
+
 ## How well does Atomic Red Team cover the MITRE ATT&CK® techniques?
 
 We can visualize how well Atomic Red Team covers the MITRE ATT&CK tactics,
