@@ -17,10 +17,10 @@ to see how it can help you gain development experience, become familiar with
 tools and tech, hone your analytical skill set, and even network with other
 security professionals.
 
-## How well does Atomic Red Team cover the Mitre ATT&CK® techniques?
+## How well does Atomic Red Team cover the MITRE ATT&CK® techniques?
 
-We can visualize how well Atomic Red Team covers the Mitre ATT&CK tactics,
-techniques, and procedures by viewing the available atomic tests on the Mitre
+We can visualize how well Atomic Red Team covers the MITRE ATT&CK tactics,
+techniques, and procedures by viewing the available atomic tests on the MITRE
 ATT&CK Navigator. The colored items on the matrix indicate that at least one
 atomic test exists for the given technique.
 
