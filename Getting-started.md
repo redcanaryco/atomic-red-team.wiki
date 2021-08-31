@@ -23,7 +23,7 @@ Before you start testing, you'll need the following:
 ## Choose a test
 
 We store all of our atomic test files in the `atomics` directory of the Atomic
-Red Team repository. To keep things organized, we divide tests into directories
+Red Team™ repository. To keep things organized, we divide tests into directories
 named after the MITRE ATT&CK® technique they represent. For example, we keep
 [Process Injection](https://attack.mitre.org/techniques/T1055) tests in
 `atomic-red-team/atomics/T1055/`.
