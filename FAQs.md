@@ -142,6 +142,6 @@ You are always free to refer to the Atomic Red Team project without our permissi
 
 Red Canary is also very proud of our unique Atomic Red Team™ logo:    
 
-<img src="https://redcanary.com/wp-content/uploads/Atomic-Red-Team-Logo.png" alt="Atomic Red Team™ Logo" width="150"/>
+<img src="https://redcanary.com/wp-content/uploads/Atomic-Red-Team-Logo.png" alt="Atomic Red Team™ Logo" width="250"/>
 
 It’s an unregistered trademark of Red Canary's, and as an original work of art it’s also copyrighted. Given that, please don’t use it without our permission--but as always, please reach out to [opensource@redcanary[.]com](mailto:opensource@redcanary.com) if you have ideas on how we can collaborate and maybe agree on a way to use that logo.
