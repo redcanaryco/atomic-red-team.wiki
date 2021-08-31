@@ -1,4 +1,4 @@
-This page is dedicated to _legacy_ resources which existed in within the Atomic Red Team repository, and were (re)moved. 
+This page is dedicated to _legacy_ resources which existed in within the Atomic Red Team™ repository, and were (re)moved. 
 
 **NOTE** - the following items are **not maintained** and may not work as expected.
 
