@@ -5,7 +5,7 @@ Submitting a basic PR using the Web Interface is easier for beginners and more i
 The following summary of git commands will help you know how to clone and setup your repository in preparation for submitting a PR.
 
 ```bash
-# Clone your fork of the Red Canary Atomic Red Team Repository
+# Clone your fork of the Red Canary Atomic Red Team™ Repository
 git clone https://github.com/<your-github-username>/atomic-red-team.git
 ​
 # Change directories into your cloned repository
