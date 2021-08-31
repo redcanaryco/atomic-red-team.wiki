@@ -1,4 +1,4 @@
-An introduction to the Atomic Red Team Ruby API.
+An introduction to the Atomic Red Team™ Ruby API.
 
 ## Contents
 
