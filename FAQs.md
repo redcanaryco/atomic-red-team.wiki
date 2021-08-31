@@ -1,4 +1,4 @@
-Answers to some common questions about Atomic Red Team.
+Answers to some common questions about Atomic Red Team™.
 
 ## What is Atomic Red Team?
 
