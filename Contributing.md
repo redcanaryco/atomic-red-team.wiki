@@ -1,4 +1,4 @@
-The basics of contributing to Atomic Red Team on Github.
+The basics of contributing to Atomic Red Team™ on Github.
 
 ## Contents
 
