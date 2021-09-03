@@ -136,7 +136,7 @@ Look for tests which have a `iaas` as a supported platform.
 
 You can freely use the Atomic Red Team™ software per its open-source license. But as you can see from the little “™” Red Canary has an unregistered trademark in the Atomic Red Team name because it’s something we are proud of, and we wouldn’t want someone else creating something else under the same name and confusing everyone.  
 
-You are always free to refer to the Atomic Red Team project without our permission--please do! But don’t use the Atomic Red Team name with your own independent project or offering in a way that could suggest Red Canary is the source or sponsor, or somehow approves of it.  If you have a good idea on how we can collaborate in using the Atomic Red Team name, then please reach out to [opensource@redcanary[.]com](mailto:opensource@redcanary.com).
+You are always free to refer to the Atomic Red Team project without our permission--please do! But don’t use the Atomic Red Team name with your own independent project or offering in a way that could suggest Red Canary is the source or sponsor, or somehow approves of it.  If you have a good idea on how we can collaborate in using the Atomic Red Team name, then please reach out to [opensource [at] redcanary[.]com](mailto:opensource@redcanary.com).
 
 ## How can I use the Atomic Red Team™ logo?
 
@@ -144,4 +144,4 @@ Red Canary is also very proud of our unique Atomic Red Team™ logo:
 
 <img src="https://redcanary.com/wp-content/uploads/Atomic-Red-Team-Logo.png" alt="Atomic Red Team™ Logo" width="250"/>
 
-It’s an unregistered trademark of Red Canary's, and as an original work of art it’s also copyrighted. Given that, please don’t use it without our permission--but as always, please reach out to [opensource@redcanary[.]com](mailto:opensource@redcanary.com) if you have ideas on how we can collaborate and maybe agree on a way to use that logo.
+It’s an unregistered trademark of Red Canary's, and as an original work of art it’s also copyrighted. Given that, please don’t use it without our permission--but as always, please reach out to [opensource [at] redcanary[.]com](mailto:opensource@redcanary.com) if you have ideas on how we can collaborate and maybe agree on a way to use that logo.
