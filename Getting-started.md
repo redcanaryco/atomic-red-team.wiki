@@ -45,7 +45,7 @@ a test from one of these lists:
 
 ## Run your test
 
-Open the Markdown test definition file and navigate to your test of choice.
+Open the Markdown test definition file and navigate to your test of choice. You can either run the test manually (copy and paste commands) or automated using an Execution Framework. This [Getting Started with Atomic Red Team](https://youtu.be/eHZEyEf_icE?t=1840) webcast recording will get you up and running with the most popular execution framework called [Invoke-AtomicRedTeam](https://github.com/redcanaryco/invoke-atomicredteam/wiki).
 
 ### Install dependencies
 
