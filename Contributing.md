@@ -50,6 +50,8 @@ file in a given technique directory. For example, you can make changes to
 existing [Process Injection](https://attack.mitre.org/techniques/T1055) tests by
 editing `atomic-red-team/atomics/T1055/T1055.yaml`.
 
+👉 **Note:** CircleCI automatically generates the `auto_generated_guid` for a new test (in the YAML). You never need to add this manually.
+
 ### Make changes to the repository
 
 When you're ready to open a pull request, follow these steps:
