@@ -1,6 +1,6 @@
 Maintainers Check List
 1) Is the atomic in the right Technique #
-2) Is it a duplicate of an atomic that already exists
+2) Is it a duplicate of an atomic that already exists (you can use GitHub search to search for key words, like the script being used, and see where else they appear in the repo)
 3) Make sure Github links within commands that are executed use the [permanent link](https://docs.github.com/en/github/managing-files-in-a-repository/managing-files-on-github/getting-permanent-links-to-files) if not in the `redcanaryco` repo
 4) Input arguments used in the prereqs, commands, and cleanup commands (not hardcoded if defined in input args).
 5) Supported files included in /bin (for binary) or /src (for human readable)
