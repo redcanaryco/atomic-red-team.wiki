@@ -85,7 +85,7 @@ You'll know your test is ready for manual review when CircleCI displays the
 ### Claim your free t-shirt
 
 First-time contributors get a free Red Canary t-shirt when their pull request is
-merged. To claim your t-shirt, message Marrelle Bailey on the [Atomic Red Team Slack workspace](https://slack.atomicredteam.io/).
+merged. To claim your t-shirt, message Adam Mashinchi on the [Atomic Red Team Slack workspace](https://slack.atomicredteam.io/).
 
 ## Designing atomic tests
 
