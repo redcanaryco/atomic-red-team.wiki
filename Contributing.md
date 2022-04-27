@@ -104,7 +104,7 @@ Adhere to these guidelines when designing new atomic tests.
 - Don't commit dependencies with dedicated repositories. Instead, use the
   `prereq_commands` YAML key to download any dependencies from their original
   sources.
-- Refer to external repositories with [permanent Github links](https://docs.github.com/en/github/managing-files-in-a-repository/getting-permanent-links-to-files)
+- Refer to external repositories with [permanent GitHub links](https://docs.github.com/en/github/managing-files-in-a-repository/getting-permanent-links-to-files)
   to prevent unexpected changes.
 - If a dependency is built into an operating system by default, don't write
   any commands to check for or install it.
