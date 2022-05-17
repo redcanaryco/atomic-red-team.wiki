@@ -32,8 +32,7 @@ If you have a new issue, [submit it here](https://github.com/redcanaryco/atomic-
 ## Open a pull request
 
 Use pull requests to submit changes to the repository for review. All pull
-requests are reviewed by the project maintainers and the continuous integration
-program [CircleCI](https://circleci.com/).
+requests are reviewed by the project maintainers.
 
 Submitting a basic PR using the Web Interface is easier for beginners and more intuitive. You can find a demo video for creating a Pull Request using the web interface [here](https://www.youtube.com/watch?v=EvDYc5oWxdI). If you are making changes to multiple files within the repository, you may prefer to use `Git` to make your changes. For more information on how to get started using Git on the command line, we have provided a [walkthrough](https://github.com/redcanaryco/atomic-red-team/wiki/Git-Command-Line).
 
@@ -72,12 +71,12 @@ list of tests in `atomics/Indexes`. You never need to update them manually.
 You must fix any failed checks before a project maintainer can approve your
 pull request:
 
-1. Go to your pull request page on Github.
-2. Select **Conversation > Show all checks > Details**.
-3. Read CircleCI's error messages and make the required changes.
+1. Go to your pull request page on GitHub.
+2. Select **Conversation >  Details**.
+3. Read GitHub's error messages and make the required changes.
 4. Commit the changes to your existing pull request.
 
-You'll know your test is ready for manual review when CircleCI displays the
+You'll know your test is ready for manual review when GitHub displays the
 "All checks have passed" message:
 
 ![Screenshot of the Github pull request page. The message "All checks have passed" is displayed.](https://user-images.githubusercontent.com/22311332/89719092-f608c580-d981-11ea-97ed-bdddcff9c105.png)
@@ -114,7 +113,7 @@ Adhere to these guidelines when designing new atomic tests.
 Each technique directory contains the following:
 
 - A YAML test file
-- A human-readable, CircleCI-generated Markdown test file
+- A human-readable, Markdown test file (automatically generated from the YAML file)
 - An optional `src` directory for source file dependencies
 - An optional `bin` directory for binary dependencies
 
