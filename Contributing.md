@@ -31,10 +31,11 @@ If you have a new issue, [submit it here](https://github.com/redcanaryco/atomic-
 
 ## Open a pull request
 
-Use pull requests to submit changes to the repository for review. All pull
-requests are reviewed by the project maintainers.
+[Demo Video for creating and submitting Pull Requests](https://youtu.be/5MCtee8_s24)
 
-Submitting a basic PR using the Web Interface is easier for beginners and more intuitive. You can find a demo video for creating a Pull Request using the web interface [here](https://www.youtube.com/watch?v=EvDYc5oWxdI). If you are making changes to multiple files within the repository, you may prefer to use `Git` to make your changes. For more information on how to get started using Git on the command line, we have provided a [walkthrough](https://github.com/redcanaryco/atomic-red-team/wiki/Git-Command-Line).
+Use pull requests to submit changes to the repository for review.
+
+Submitting a basic PR using the Web Interface is easier for beginners and more intuitive. If you are making changes to multiple files within the repository, you may prefer to use `Git` to make your changes. For more information on how to get started using Git on the command line, we have provided a [walkthrough](https://github.com/redcanaryco/atomic-red-team/wiki/Git-Command-Line).
 
 ### Edit or add atomic tests
 
