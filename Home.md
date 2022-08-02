@@ -2,6 +2,8 @@ Atomic Red Team™ is a library of simple tests that every security team can
 execute to test their controls. Tests are focused, have few dependencies, and
 are defined in a structured format that can be used by automation frameworks.
 
+![](static/atr-demo.gif)
+
 ## [Getting started](https://github.com/redcanaryco/atomic-red-team/wiki/Getting-started)
 
 All you need to know to execute atomic tests.
