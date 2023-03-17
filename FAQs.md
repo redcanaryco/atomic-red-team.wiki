@@ -149,8 +149,7 @@ It’s an unregistered trademark of Red Canary's, and as an original work of art
 ## How to write atomics for cloud?
 There are several ways to write an atomic against a AWS/Azure/GCP environments, but these are the two most common ways to simulate an attack against cloud using Atomic Red Team: 
 
-1) Command Line Interface (CLI) 
-All major cloud providers have their CLI (Command Line Interface) tools available, each specific to a particular cloud provider for example: AWS CLI, Azure CLI, Gcloud CLI
+1) ** Command Line Interface (CLI) ** - All major cloud providers have their CLI (Command Line Interface) tools available, each specific to a particular cloud provider for example: AWS CLI, Azure CLI, Gcloud CLI
 
 While authoring an atomic using this method, the user will ensure these tools are installed and configured in the prerequisites section and then use the same CLI tools to attack the cloud environment. 
 
@@ -160,7 +159,7 @@ Example :
 [AWS CloudWatch Log Stream Deletes](https://github.com/redcanaryco/atomic-red-team/blob/8ec0ff54c6a0c4b90ea5abb6a61571c588ad08cc/atomics/T1562.008/T1562.008.yaml#L357) - We use the aws cli to create and delete a cloud watch log stream
 
 
-2) Using Terraform and Cloud CLI  tools
+2) **Using Terraform and Cloud CLI  tools**
 
 In this method of writing an atomic, we will be using a combination of terraform and cloud cli tools to simulate an attack. However, when using this there are terraform files needed in a specific directory structure. Let’s take this example:
 
