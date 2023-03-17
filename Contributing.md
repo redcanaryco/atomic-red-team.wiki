@@ -141,7 +141,7 @@ Each technique directory contains the following:
 - Prefer `sh` to `bash` for Linux tests.
 
 ## How to write atomics for cloud
-There are several ways to write an atomic against a AWS/Azure/GCP environments, but these are the two most common ways to simulate an attack against cloud using Atomic Red Team: 
+There are several ways to write an atomic against a AWS/Azure/GCP environments, but these are the three ways to simulate an attack against cloud using Atomic Red Team: 
 
 1) **Command Line Interface (CLI)**- All major cloud providers have their CLI (Command Line Interface) tools available, each specific to a particular cloud provider for example: AWS CLI, Azure CLI, Gcloud CLI
 
@@ -177,3 +177,9 @@ Invoke-AtomicRedTeam can programmatically identify these files to execute this n
 
 In the execution section: we can simply run AWS CLI commands to simulate the attack and 
 during clean up: we would run `terraform destroy -auto-approve` to destroy the resources.
+
+3) ** Using third party simulation tools **
+
+One such example of this method is using [Stratus Red Team](https://github.com/DataDog/stratus-red-team), an open source tool developed by DataDog. 
+
+Example - [AWS - Retrieve EC2 Password Data using stratus](https://github.com/redcanaryco/atomic-red-team/blob/c967af10603d9bb3d577af000098fab2bb95b527/atomics/T1552/T1552.yaml#L4) 
