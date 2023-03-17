@@ -17,7 +17,7 @@ The basics of contributing to Atomic Red Team™ on Github.
   - [Test descriptions](#test-descriptions)
   - [Test names](#test-names)
   - [Test portability](#test-portability)
-  - [How to write atomics for cloud](#How-to-write-atomics-for-cloud)
+- [How to write atomics for cloud](#How-to-write-atomics-for-cloud)
 ## Submit an issue
 
 We use Github issues to track the following:
