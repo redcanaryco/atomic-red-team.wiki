@@ -178,7 +178,8 @@ Invoke-AtomicRedTeam can programmatically identify these files to execute this n
 In the execution section: we can simply run AWS CLI commands to simulate the attack and 
 during clean up: we would run `terraform destroy -auto-approve` to destroy the resources.
 
-3) ** Using third party simulation tools **
+
+3) **Using third party tools **
 
 One such example of this method is using [Stratus Red Team](https://github.com/DataDog/stratus-red-team), an open source tool developed by DataDog. 
 
