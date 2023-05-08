@@ -85,7 +85,7 @@ You'll know your test is ready for manual review when GitHub displays the
 ### Claim your free t-shirt
 
 First-time contributors get a free Red Canary t-shirt when their pull request is
-merged. To claim your t-shirt, email the [Red Canary Open Source Team](mailto:opensource@redcanary.com).
+merged. To claim your t-shirt, [fill out this form](https://form.asana.com/?k=6EtLaHO7FNHpw1oHrDLJ6g&d=287767067086141).
 
 ## Designing atomic tests
 
