@@ -1,4 +1,9 @@
 Maintainers Check List
+
+**Note**: Please remember to thank our first-time contributors. I like to include a link to the contributors page where they can get their free t-shirt like this...
+
+Thanks for your first-time contribution. Keep it up! Don't forget to [claim your free t-shirt](https://github.com/redcanaryco/atomic-red-team/wiki/Contributing#claim-your-free-t-shirt)
+
 1) Is the atomic in the right Technique #
 2) Is it a duplicate of an atomic that already exists (you can use GitHub search to search for key words, like the script being used, and see where else they appear in the repo)
 3) Make sure Github links within commands that are executed use the [permanent link](https://docs.github.com/en/github/managing-files-in-a-repository/managing-files-on-github/getting-permanent-links-to-files) if not in the `redcanaryco` repo
