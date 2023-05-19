@@ -4,6 +4,8 @@ are defined in a structured format that can be used by automation frameworks.
 
 ![](https://github.com/redcanaryco/atomic-red-team/blob/master/static/atr-demo.gif)
 
+You can see a variety of atomic tests in action in the [Atomic Spotlight series](https://www.youtube.com/playlist?list=PL-4fuTjKox5en_SOd0teFlsk9co4StXnW) on YouTube.
+
 ## [Getting started](https://github.com/redcanaryco/atomic-red-team/wiki/Getting-started)
 
 All you need to know to execute atomic tests.
