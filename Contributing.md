@@ -101,7 +101,7 @@ Adhere to these guidelines when designing new atomic tests.
 ### Dependencies
 
 - Provide the source code of any custom binaries.
-- Don't commit dependencies with their own dedicated repositories. Instead, use the
+- Don't commit dependencies that have their own external GitHub repositories into this project. Instead, use the
   `prereq_commands` YAML key to download any dependencies from their original
   sources into the **ExternalPayloads** directory which is in the same folder as the **atomics** folder.
 - Refer to external repositories with [permanent GitHub links](https://docs.github.com/en/github/managing-files-in-a-repository/getting-permanent-links-to-files)
