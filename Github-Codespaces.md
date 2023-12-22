@@ -12,6 +12,12 @@ GitHub Codespaces are free upto 60 hours per month if you are using a 2 core mac
 
 # Usage 
 
+You can find the `Open in GitHub Codespaces` button at the bottom of [README.md](https://github.com/redcanaryco/atomic-red-team/tree/devcontainer?tab=readme-ov-file#contribute-to-atomic-red-team). This will open a new page to create your codespace environment. 
+- **Repository**:  Choose your forked repository instead of `redcanaryco/atomic-red-team`
+- **Branch**: Choose the branch that you want to test
+- **Region**: Optional, choose the region closest to your location to avoid any latency issues.
+
+<img src="https://github.com/redcanaryco/atomic-red-team/assets/27735081/f7b7bb21-6a2c-45c0-aedf-8b52f3a0999f" width=1000>
 
 # How it works ?
 
