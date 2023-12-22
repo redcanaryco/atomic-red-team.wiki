@@ -1,0 +1,28 @@
+# What are Github Codespaces ?
+
+From GitHub docs, A codespace is a development environment that's hosted in the cloud. GitHub Codespaces run on a variety of VM-based compute options hosted by GitHub.com, which you can configure from 2 core machines up to 32 core machines. You can connect to your codespaces from the browser or locally using an IDE like Visual Studio Code or IntelliJ.
+
+Right now, GitHub Codespaces support only Linux containers as development environments. This codespace environment installs powershell, invoke-atomicredteam and powershell-yaml modules and sets up user profiles to quickly run atomic tests. You can add new atomic tests from your browser(codespaces), test them and then create PRs from your browser without creating a VM. 
+
+### Pricing 
+
+GitHub Codespaces are free upto 60 hours per month if you are using a 2 core machine. More pricing information can be found below. 
+
+<img src="https://github.com/redcanaryco/atomic-red-team/assets/27735081/6bd942b5-df11-4009-9988-11fcc4b15172" width=1000/>
+
+# Usage 
+
+
+# How it works ?
+
+After you click, Open in Codespace, GitHub pulls down the image specified on `.devcontainer/devcontainer.json` and installs all the modules specified. It also installs VSCode extensions and create home profiles. 
+
+<img src="https://github.com/redcanaryco/atomic-red-team/assets/27735081/972c2d24-aeb3-4db1-bffd-76ea93c34618" width=1000>
+
+
+After the container is built, it displays a VSCode IDE within the browser window. Here you can run any commands like you run on a VM. 
+
+<img src="https://github.com/redcanaryco/atomic-red-team/assets/27735081/97aaea0c-ee34-426f-b1e2-04ee1e6eefa8" width=1000>
+
+
+
