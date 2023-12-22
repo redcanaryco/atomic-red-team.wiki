@@ -16,6 +16,7 @@ You can find the `Open in GitHub Codespaces` button at the bottom of [README.md]
 - **Repository**:  Choose your forked repository instead of `redcanaryco/atomic-red-team`
 - **Branch**: Choose the branch that you want to test
 - **Region**: Optional, choose the region closest to your location to avoid any latency issues.
+- **Machine type**: 2-core(8GB RAM) or 4-core(16GB RAM). Note that, choosing 4-core would reduce your number of free hours to 30 hours per month instead of 60. 
 
 <img src="https://github.com/redcanaryco/atomic-red-team/assets/27735081/f7b7bb21-6a2c-45c0-aedf-8b52f3a0999f" width=1000>
 
@@ -31,4 +32,6 @@ After the container is built, it displays a VSCode IDE within the browser window
 <img src="https://github.com/redcanaryco/atomic-red-team/assets/27735081/97aaea0c-ee34-426f-b1e2-04ee1e6eefa8" width=1000>
 
 
+
+**Note:** Terminate your codespace instance once you finish your tests. This will save your codespace hours. 
 
