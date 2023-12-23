@@ -33,5 +33,8 @@ After the container is built, it displays a VSCode IDE within the browser window
 
 
 
-**Note:** Terminate your codespace instance once you finish your tests. This will save your codespace hours. 
+**Note:** Terminate your codespace instance once you finish your tests. This will save your codespace hours. You can stop your instance by visiting this link [here](https://github.com/codespaces). Choose the instance that's running and click `Stop your codespace` to temporarily stop them. Stopping the instance will persist your changes made within the container. You can again resume this instance later if needed.
+
+<img width="1000" alt="Screenshot 2023-12-22 at 11 56 51 PM" src="https://github.com/redcanaryco/atomic-red-team/assets/27735081/f80682e9-2283-4b07-a222-4517e50e401b">
+
 
