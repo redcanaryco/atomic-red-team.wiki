@@ -108,8 +108,7 @@ credential stuffing, zero-day exploitation, and so on.
 Yes.
 
 You can manually chain tests together by running individual atomic tests back to
-back but there is no automated solution for emulating a specific attack group as
-a whole. But stayed tuned, this feature has been requested and is in the works.
+back. [Invoke-AtomicRedTeam execution framework](https://github.com/redcanaryco/invoke-atomicredteam/wiki) provides automation of this with their [Adversary Emulation](https://github.com/redcanaryco/invoke-atomicredteam/wiki/Adversary-Emulation) and [Continuous Atomic Testing](https://github.com/redcanaryco/invoke-atomicredteam/wiki/Continuous-Atomic-Testing) features.
 
 ## Can I run an Atomic Red Team test on a remote machine where Atomic Red Team is not installed?
 
