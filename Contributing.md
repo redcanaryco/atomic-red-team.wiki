@@ -42,7 +42,7 @@ Submitting a basic PR using the Web Interface is easier for beginners and more i
 There are two ways to create new atomic tests:
 
 - Use the atomic GUI web interface. See the [atomic GUI wiki page](https://github.com/redcanaryco/invoke-atomicredteam/wiki/The-atomic-GUI).
-- Write a new test by hand. Use the [atomic test YAML specification file](https://github.com/redcanaryco/atomic-red-team/blob/master/atomic_red_team/spec.yaml)
+- Write a new test by hand. Use the [atomic test YAML specification file](https://github.com/redcanaryco/atomic-red-team/wiki/Sample-Spec)
   as a template.
 
 You can also make changes to existing atomic tests by editing the YAML test
